@@ -1,6 +1,6 @@
 "use client";
 
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink, Code2 } from "lucide-react";
 
 export interface Project {
   number:      string;   // e.g. "01"
@@ -76,7 +76,7 @@ export default function ProjectCard({ project }: { project: Project }) {
                 className="text-ink-600 hover:text-ink-50 transition-colors"
                 aria-label={`${project.title} on GitHub`}
               >
-                <Github size={16} />
+                <Code2 size={16} />
               </a>
             )}
             {project.liveUrl && (

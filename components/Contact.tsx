@@ -1,7 +1,7 @@
 "use client";
 
 import { useState }    from "react";
-import { Send, Mail, MapPin, Github, Linkedin, Twitter } from "lucide-react";
+import { Send, Mail, MapPin, Code2, BriefcaseBusiness, MessageCircle } from "lucide-react";
 import SectionLabel     from "./SectionLabel";
 
 export default function Contact() {
@@ -24,12 +24,12 @@ export default function Contact() {
         <div className="mb-14">
           <SectionLabel number="04" label="Get In Touch" />
           <h2 className="font-serif text-4xl md:text-5xl leading-tight text-ink-50 max-w-lg">
-            Let's build something{" "}
+            Let’s build something{" "}
             <em className="not-italic text-gradient">together.</em>
           </h2>
           <p className="mt-4 text-ink-400 text-lg max-w-md">
             {/* ── EDIT: your contact copy ──────────────────────────────── */}
-            Whether it's a freelance project, an internship opportunity, or
+            Whether it’s a freelance project, an internship opportunity, or
             just a chat about React — my inbox is always open.
           </p>
         </div>
@@ -140,9 +140,9 @@ export default function Contact() {
               <div className="flex gap-4">
                 {/* ── EDIT: update href values ────────────────────────── */}
                 {[
-                  { icon: Github,   href: "https://github.com",   label: "GitHub"   },
-                  { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-                  { icon: Twitter,  href: "https://twitter.com",  label: "Twitter"  },
+                  { icon: Code2, href: "https://github.com", label: "GitHub" },
+                  { icon: BriefcaseBusiness, href: "https://linkedin.com", label: "LinkedIn" },
+                  { icon: MessageCircle, href: "https://twitter.com", label: "Twitter" },
                 ].map(({ icon: Icon, href, label }) => (
                   <a
                     key={label}

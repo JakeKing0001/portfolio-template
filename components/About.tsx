@@ -23,15 +23,15 @@ export default function About() {
           </h2>
           {/* ── EDIT: write your own bio paragraphs ─────────────────────── */}
           <p className="text-ink-400 leading-relaxed mb-4">
-            I'm a Computer Science student at UC Davis with a deep love for the
+            I’m a Computer Science student at UC Davis with a deep love for the
             intersection of design and engineering. My journey started in high
             school when I built my first website — a fan page that somehow got
-            3,000 visitors. I've been chasing that feeling ever since.
+            3,000 visitors. I’ve been chasing that feeling ever since.
           </p>
           <p className="text-ink-400 leading-relaxed mb-8">
             Today I build production-grade React applications, contribute to
-            open source, and mentor peers through my university's coding club.
-            When I'm not pushing pixels, you'll find me rock-climbing or
+            open source, and mentor peers through my university’s coding club.
+            When I’m not pushing pixels, you’ll find me rock-climbing or
             hunting down the best espresso in Sacramento.
           </p>
 

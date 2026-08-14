@@ -51,7 +51,7 @@ export default function Projects() {
         <div>
           <SectionLabel number="03" label="Featured Projects" />
           <h2 className="font-serif text-4xl md:text-5xl leading-tight text-ink-50">
-            Things I've{" "}
+            Things I’ve{" "}
             <em className="not-italic text-gradient">shipped.</em>
           </h2>
         </div>

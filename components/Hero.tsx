@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowDown, Code2, BriefcaseBusiness, Mail } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -35,7 +35,7 @@ export default function Hero() {
           {/* ── Main heading ─────────────────────────────────────────────── */}
           <h1 className="animate-fade-up delay-100 font-serif text-5xl sm:text-6xl md:text-7xl leading-[1.08] tracking-tight mb-6">
             {/* ── EDIT: your name ─────────────────────────────────────── */}
-            Hi, I'm{" "}
+            Hi, I’m{" "}
             <em className="not-italic text-gradient">Alex Carter</em>
             <span className="block mt-1 text-ink-200">
               — Frontend Developer.
@@ -76,7 +76,7 @@ export default function Hero() {
               className="text-ink-600 hover:text-ink-50 transition-colors duration-200"
               aria-label="GitHub"
             >
-              <Github size={18} />
+              <Code2 size={18} />
             </a>
             <a
               href="https://linkedin.com"
@@ -85,7 +85,7 @@ export default function Hero() {
               className="text-ink-600 hover:text-ink-50 transition-colors duration-200"
               aria-label="LinkedIn"
             >
-              <Linkedin size={18} />
+              <BriefcaseBusiness size={18} />
             </a>
             <a
               href="mailto:alex@example.com"
